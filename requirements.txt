@@ -1,0 +1,6 @@
+langchain
+openai
+chromadb
+beautifulsoup4
+requests
+tiktoken
